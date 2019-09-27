@@ -1,4 +1,8 @@
 This is an alphabetical by last name list of all project members and links to their GitHub profiles.
 
-* [Kyle Pugh](https://github.com/kyletpugh)
-* [Ryan Yoak](https://github.com/RyanYoak)
+* [Edwin Almaraz](https://github.com/almaraze) (Requirements Analyst)
+* [Marcus Arnett](https://github.com/MaidenoftheMain) (Developer)
+* [Zackary Beal](https://github.com/ZackBeal) (Operations Engineer)
+* [Nate O'Halloran](https://github.com/DataByne) (President)
+* [Kyle Pugh](https://github.com/kyletpugh) (Project Manager)
+* [Ryan Yoak](https://github.com/RyanYoak) (Test Engineer)
