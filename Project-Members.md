@@ -5,4 +5,4 @@ This is an alphabetical by last name list of all project members and links to th
 * [Zackary Beal](https://github.com/ZackBeal) (Operations Engineer)
 * [Nate O'Halloran](https://github.com/DataByne) (President)
 * [Kyle Pugh](https://github.com/kyletpugh) (Project Manager)
-* [Ryan Yoak](https://github.com/RyanYoak) (Test Engineer)
+* [Ryan Yoak](https://github.com/RyanYoak) (Test Engineer / Developer)
