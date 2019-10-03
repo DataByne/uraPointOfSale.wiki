@@ -4,4 +4,5 @@ This is a group project for the Kent State University CS 33901 Software Engineer
 
 * [[Project Burndown Charts|Burndown-Charts]]
 * [[How to turn User Stories into Feature Lists|Turning-User-Stories-into-Features]]
+* [[Sprints|Sprints]]
 
