@@ -1,5 +1,8 @@
-# Table of Sprints
-|Sprint Number|Starting Date|Ending Date|
-|-------------|-------------|-----------|
-|[Sprint 1](https://github.com/DataByne/uraPointOfSale/projects/1)|9/30/19|10/4/19|
-|[Sprint 2](https://github.com/DataByne/uraPointOfSale/projects/4)|10/5/19|N/A|
+# Sprint Overview
+As per the specifications of or professor, [Dr. Delozier](http://www.drdelozier.net/), we are using Scrum and agile to develop our project and thus our project is broken into sprints. Our first sprint began on September 30th and the project is ongoing. 
+
+## Table of Sprints
+|Sprint Number|Starting Date|Ending Date|Sprint Review and Description|
+|-------------|-------------|-----------|-----------------------------|
+|[Sprint 1](https://github.com/DataByne/uraPointOfSale/projects/1)|9/30/19|10/4/19|N/A|
+|[Sprint 2](https://github.com/DataByne/uraPointOfSale/projects/4)|10/5/19|N/A|N/A|
