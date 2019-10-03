@@ -1,5 +1,5 @@
 # Steps
-1. Find a user story you want to convert into features in the User Stories Project.
+1. Find a user story you want to convert into features in the [User Stories Project](https://github.com/DataByne/uraPointOfSale/projects/5).
 2. Self assigns that user story to yourself and move it into the "In Progress" tab of the User Stories Project Kanban.
 3. Create new issues for each of the features that need to be made from the user story and give them the "Enhancement" tag.
 4. Comment under the user story the features made and link to their issues.
