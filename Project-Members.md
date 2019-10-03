@@ -5,7 +5,7 @@ This is an alphabetical by last name list of all project members and links to th
 * [Zackary Beal](https://github.com/ZackBeal) (Operations Engineer)
 * [Reece Dulworth](https://github.com/rdulwort) (Software Developer)
 * [Abdulkader Fatouh](https://github.com/akf98) (Software Developer)
-* Kevin Jarrells (Market Analyst)
+* [Kevin Jarrells](https://github.com/4classKSU) (Market Analyst)
 * [Elorm Kumahor](https://github.com/Praven18) (Test Engineer / Software Developer)
 * Hoang Le (Software Developer)
 * [Nate O'Halloran](https://github.com/DataByne) (President)
