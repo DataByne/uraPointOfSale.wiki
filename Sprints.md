@@ -4,5 +4,5 @@ As per the specifications of or professor, [Dr. Delozier](http://www.drdelozier.
 ## Table of Sprints
 |Sprint Number|Starting Date|Ending Date|Sprint Review and Description|
 |-------------|-------------|-----------|-----------------------------|
-|[Sprint 1](https://github.com/DataByne/uraPointOfSale/projects/1)|9/30/19|10/4/19|N/A|
-|[Sprint 2](https://github.com/DataByne/uraPointOfSale/projects/4)|10/5/19|N/A|N/A|
+|[0.0 - Sprint 1](https://github.com/DataByne/uraPointOfSale/projects/1)|9/30/19|10/4/19|N/A|
+|[0.0 - Sprint 2](https://github.com/DataByne/uraPointOfSale/projects/4)|10/5/19|N/A|N/A|
