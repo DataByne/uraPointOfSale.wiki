@@ -1,11 +1,21 @@
 These are the issue burndown charts for the project and each sprint generated from this [google sheet](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q). As a note, sometimes the caching causes the images to display "No data", you can just click on the graph to be taken to the sheet graph which will work.
 
 * [Project Burndown](#project-burndown)
+* [User Stories Burndown](#user-stories-burndown)
+* [Features Burndown](#features-burndown)
 * [0.0 - Sprint 1 Burndown](#00---sprint-1-burndown)
 
 #### [Project Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=0)
 
 [![Project Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vSN2DAxbbpQIXj9qeBz7x43PFXor2Qq7zsR-d77jXtOr5vpWo_ZaNagCGgn9sAcySN8OBnjLd8pNaMy/pubchart?oid=280220013&format=image)](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=1546130210)
+
+#### [User Stories Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=1693020863)
+
+[![User Stories Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vSN2DAxbbpQIXj9qeBz7x43PFXor2Qq7zsR-d77jXtOr5vpWo_ZaNagCGgn9sAcySN8OBnjLd8pNaMy/pubchart?oid=2049300109&format=image)](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=728233576)
+
+#### [Features Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=1023441249)
+
+[![Features Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vSN2DAxbbpQIXj9qeBz7x43PFXor2Qq7zsR-d77jXtOr5vpWo_ZaNagCGgn9sAcySN8OBnjLd8pNaMy/pubchart?oid=1234972161&format=image)](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=1972609561)
 
 #### [0.0 - Sprint 1 Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=733220630)
 
