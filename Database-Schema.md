@@ -1,50 +1,117 @@
 # DBDiagram.io
 To create our database schema we are using [dbdiagram.io](https://dbdiagram.io/home). A quick and simple tutorial can be found [here](https://hackernoon.com/dbdiagram-io-a-database-diagram-designer-built-for-developers-and-analysts-975f310d4f13).
 
+# Image
+
+![This is the database schema](https://github.com/DataByne/uraPointOfSale/blob/master/images/database%20schema.PNG)
+
 # Code
 
  ```
 table sales{
-  sale_id bigint PK
-  sale_date datetime
-  total float
-  employee int
-  customer int
-  items int
-  }
-  
+ sale_id bigint PK
+ sale_date datetime
+ total float
+ employee int
+ customer int
+ items int
+ }
+ 
 table employees{
-  employee_id bigint PK
-  name varchar
-  age tinyint
-  gender varchar
-  hiring_date datetime
-  phone_number varchar
-  address varchar
-  ssn char(9)
-  email varchar
+ employee_id bigint PK
+ name varchar
+ age tinyint
+ gender varchar
+ hiring_date datetime
+ phone_number varchar
+ address varchar
+ ssn char(9)
+ email varchar
 }
 
 table clocks{
-  employee bigint
-  in datetime
-  out datetime
+  employee_id bigint
+  time_in datetime
+  time_out datetime
 }
 
 table customer{
-  customer_id bigint PK
-  email varchar
+ customer_id bigint PK
+ email varchar
+ name varchar
+ age tinyint
+ gender varchar
+ address varchar
+ phone_number varchar
+ 
+}
+
+table products{
+  product_id bigint PK
+  product varchar
+  price float
+  description varchar
+  stock bigint
+  last_refill datetime
+  next_refill datetime
+}
+
+table subproducts{
+  product_id bigint
+  subproduct_id bigint
+  price float
+}
+
+table combodeals{
+  deal_id bigint PK
   name varchar
-  age tinyint
-  gender varchar
-  address varchar
-  phone_number varchar
-  
+  start datetime
+  end datetime
+  active boolean
+  deduction float
+}
+
+table combos{
+  deal_id bigint
+  product_id bigint
+}
+
+table categories{
+  category_id bigint PK
+  category_name varchar
+}
+
+table categoryitems{
+  category_id bigint
+  product_id bigint
+}
+
+table payment{
+  payment_id bigint PK
+  sale_id bigint
+  debit_amount float
+  cash_amount float
+  gift_amount float
+  total_payment float
 }
 
 Ref: "sales"."employee" < "employees"."employee_id"
 
-Ref: "clocks"."employee" < "employees"."employee_id"
+Ref: "clocks"."employee_id" < "employees"."employee_id"
 
 Ref: "sales"."customer" < "customer"."customer_id"
+
+Ref: "combos"."deal_id" < "combodeals"."deal_id"
+
+Ref: "combos"."product_id" < "products"."product_id"
+
+Ref: "categoryitems"."category_id" < "categories"."category_id"
+
+Ref: "categoryitems"."product_id" < "products"."product_id"
+
+Ref: "payment"."sale_id" < "sales"."sale_id"
+
+Ref: "subproducts"."product_id" < "products"."product_id"
+
+Ref: "subproducts"."subproduct_id" < "products"."product_id"
 ```
