@@ -3,7 +3,7 @@ To create our database schema we are using [dbdiagram.io](https://dbdiagram.io/h
 
 # Image
 
-![This is the database schema](https://github.com/DataByne/uraPointOfSale/blob/master/images/database%20schema.PNG)
+![This is the database schema](https://raw.githubusercontent.com/DataByne/uraPointOfSale/master/images/database.png)
 
 # Code
 
@@ -30,9 +30,10 @@ table employees{
 }
 
 table clocks{
-  employee_id bigint
-  time_in datetime
-  time_out datetime
+  employee_id bigint PK
+  time_in datetime PK
+  time_out datetime 
+  
 }
 
 table customer{
@@ -57,8 +58,8 @@ table products{
 }
 
 table subproducts{
-  product_id bigint
-  subproduct_id bigint
+  product_id bigint PK
+  subproduct_id bigint PK
   price float
 }
 
@@ -72,8 +73,8 @@ table combodeals{
 }
 
 table combos{
-  deal_id bigint
-  product_id bigint
+  deal_id bigint PK
+  product_id bigint PK
 }
 
 table categories{
@@ -82,8 +83,8 @@ table categories{
 }
 
 table categoryitems{
-  category_id bigint
-  product_id bigint
+  category_id bigint PK
+  product_id bigint PK
 }
 
 table payment{
