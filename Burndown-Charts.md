@@ -5,6 +5,7 @@ These are the issue burndown charts for the project and each sprint generated fr
 * [Features Burndown](#features-burndown)
 * [0.0 - Sprint 1 Burndown](#00---sprint-1-burndown)
 * [0.0 - Sprint 2 Burndown](#00---sprint-2-burndown)
+* [0.0 - Sprint 3 Burndown](#00---sprint-3-burndown)
 
 #### [Project Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=0)
 
@@ -25,3 +26,7 @@ These are the issue burndown charts for the project and each sprint generated fr
 #### [0.0 - Sprint 2 Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=1355309115)
 
 [![0.0 - Sprint 2 Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vSN2DAxbbpQIXj9qeBz7x43PFXor2Qq7zsR-d77jXtOr5vpWo_ZaNagCGgn9sAcySN8OBnjLd8pNaMy/pubchart?oid=528960696&format=image)](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=322326729)
+
+#### [0.0 - Sprint 3 Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=1078383482)
+
+[![0.0 - Sprint 3 Burndown Chart](https://docs.google.com/spreadsheets/d/e/2PACX-1vSN2DAxbbpQIXj9qeBz7x43PFXor2Qq7zsR-d77jXtOr5vpWo_ZaNagCGgn9sAcySN8OBnjLd8pNaMy/pubchart?oid=803424477&format=image)](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=8654924)
