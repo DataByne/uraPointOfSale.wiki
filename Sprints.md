@@ -5,4 +5,5 @@ As per the specifications of or professor, [Dr. Delozier](http://www.drdelozier.
 |Sprint Number|Starting Date|Ending Date|Sprint Review and Description|
 |-------------|-------------|-----------|-----------------------------|
 |[0.0 - Sprint 1](https://github.com/DataByne/uraPointOfSale/projects/1)|2019/09/30|2019/10/04|Project planning, user stories, features, server/hosting setup|
-|[0.0 - Sprint 2](https://github.com/DataByne/uraPointOfSale/projects/4)|2019/10/05|2019/10/12|N/A|
+|[0.0 - Sprint 2](https://github.com/DataByne/uraPointOfSale/projects/4)|2019/10/05|2019/10/13|Development design, user stories, features|
+|[0.0 - Sprint 3](https://github.com/DataByne/uraPointOfSale/projects/7)|2019/10/14|2019/10/20|N/A|
