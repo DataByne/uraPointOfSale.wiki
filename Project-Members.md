@@ -7,7 +7,7 @@ This is an alphabetical by last name list of all project members and links to th
 * [Abdulkader Fatouh](https://github.com/akf98) (Software Developer)
 * [Kevin Jarrells](https://github.com/4classKSU) (Market Analyst)
 * [Elorm Kumahor](https://github.com/Praven18) (Test Engineer / Software Developer)
-* Hoang Le (Software Developer)
+* [Hoang Le](https://gihub.com/peterle08) (Software Developer)
 * [Nate O'Halloran](https://github.com/DataByne) (President)
 * [Kyle Pugh](https://github.com/kyletpugh) (Project Manager)
 * [Joe Putaturo](https://github.com/J03P) (Software Developer)
