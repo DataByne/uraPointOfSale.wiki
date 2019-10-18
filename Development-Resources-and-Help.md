@@ -1,5 +1,3 @@
-# Development Resources
-
 Resources for web development and help
 
 * [General Development](#general-development)
