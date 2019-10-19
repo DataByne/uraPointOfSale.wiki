@@ -9,6 +9,7 @@ Resources for web development and help
   - [Cascading Style Sheets (CSS)](#cascading-style-sheets-css)
   - [JavaScript (JS)](#javascript-js)
 * [Back End Development](#back-end-development)
+  - [Flask](#flask)
   - [PostgreSQL](#postgresql)
   - [psycopg2](#psycopg2)
 
@@ -60,6 +61,10 @@ Resources for front end web development
 ## Back End Development
 
 Resources for back end web development
+
+### Flask
+
+* [Flask documentation](http://flask.palletsprojects.com/en/1.1.x)
 
 ### PostgreSQL
 
