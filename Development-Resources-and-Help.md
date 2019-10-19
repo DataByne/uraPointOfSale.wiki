@@ -8,6 +8,7 @@ Resources for web development and help
   - [Hypertext Markup Language (HTML)](#hypertext-markup-language-html)
   - [Cascading Style Sheets (CSS)](#cascading-style-sheets-css)
   - [JavaScript (JS)](#javascript-js)
+  - [Angular](#angular)
 * [Back End Development](#back-end-development)
   - [Flask](#flask)
   - [PostgreSQL](#postgresql)
@@ -59,6 +60,10 @@ Resources for front end web development
 * [JS at MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * [JS at W3C](https://www.w3.org/standards/webdesign/script)
 * [JS at W3Schools](https://www.w3schools.com/js/default.asp)
+
+### Angular
+
+* [Angular documentation](https://angular.io/docs)
 
 ## Back End Development
 
