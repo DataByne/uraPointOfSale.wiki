@@ -1,5 +1,9 @@
 Please use a Linux environment (Ubuntu 18.04+ releases appear to work well).
 
+* [Setup Angular development environment](#setup-angular-development-environment)
+* [Locally build and test the site](#locally-build-and-test-the-site)
+* [Build deployment](#build-deployment)
+
 ## Setup Angular development environment
 
 This installs the NodeJS package manager, updates the package information, reinstalls the latest package manager, then install Angular CLI.
