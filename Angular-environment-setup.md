@@ -6,7 +6,7 @@ Please use a Linux environment (Ubuntu 18.04+ releases appear to work well).
 
 ## Setup Angular development environment
 
-This installs the NodeJS package manager, updates the package information, reinstalls the latest package manager, then install Angular CLI.
+This installs the NodeJS package manager, updates the package information, reinstalls the latest package manager, then install Angular CLI. From a terminal:
 
 ```bash
 sudo apt install npm
@@ -16,7 +16,7 @@ sudo npm i -g @angular/cli
 ```
 ## Locally build and test the site
 
-This builds and locally tests the site, the `--open` or `-o` argument automatically opens a new browser to the site. Use CTRL+C in the terminal to kill a process when you no longer want the process running.
+This builds and locally tests the site, the `--open` or `-o` argument automatically opens a new browser to the site. Use CTRL+C in the terminal to kill a process when you no longer want the process running. From a terminal:
 
 ```bash
 ng serve --open
