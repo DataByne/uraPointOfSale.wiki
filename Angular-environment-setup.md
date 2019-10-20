@@ -13,8 +13,8 @@ From a terminal:
 ```bash
 sudo apt install npm
 sudo npm update
-sudo npm i -g npm@lastest
-sudo npm i -g @angular/cli
+sudo npm install -g npm@lastest
+sudo npm install -g @angular/cli
 ```
 ## Locally build and test the site
 
@@ -23,6 +23,7 @@ This builds and locally tests the site, the `--open` or `-o` argument automatica
 From a terminal:
 
 ```bash
+npm install --save
 ng serve --open
 ```
 
