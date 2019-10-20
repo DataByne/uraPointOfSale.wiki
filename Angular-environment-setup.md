@@ -1,0 +1,19 @@
+Please use a Linux environment (Ubuntu 18.04+ releases appear to work well).
+
+## Setup Angular development environment
+
+This installs the NodeJS package manager, updates the package information, reinstalls the latest package manager, then install Angular CLI.
+
+```bash
+sudo apt install npm
+sudo npm update
+sudo npm i -g npm@lastest
+sudo npm i -g @angular/cli
+```
+## Locally build and test the site
+
+This builds and locally tests the site, the `--open` or `-o` argument automatically opens a new browser to the site.
+
+```bash
+ng serve --open
+```
