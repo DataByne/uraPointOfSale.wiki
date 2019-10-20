@@ -35,6 +35,7 @@ Resources for general web development
 * [Creating a pull request from a fork](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork)
 * [Adding a pull request to a project](https://help.github.com/en/articles/adding-issues-and-pull-requests-to-a-project-board#adding-issues-and-pull-requests-to-a-project-board-from-the-sidebar)
 * [Changing the base branch of a pull request](https://help.github.com/en/articles/changing-the-base-branch-of-a-pull-request)
+* [Closing an issue by using keywords in pull request](https://help.github.com/en/articles/closing-issues-using-keywords)
 
 ### Python
 
