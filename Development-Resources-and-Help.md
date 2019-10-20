@@ -30,6 +30,7 @@ Resources for general web development
 ### GitHub
 
 * [GitHub Help](https://help.github.com/en)
+* [Generating a new SSH key](https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 * [Creating a pull request](https://help.github.com/en/articles/creating-a-pull-request)
 * [Creating a pull request from a fork](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork)
 * [Adding a pull request to a project](https://help.github.com/en/articles/adding-issues-and-pull-requests-to-a-project-board#adding-issues-and-pull-requests-to-a-project-board-from-the-sidebar)
@@ -69,6 +70,7 @@ Resources for front end web development
 ### Angular
 
 * [Angular documentation](https://angular.io/docs)
+* [[Angular environment setup|Angular-environment-setup]]
 
 ## Back End Development
 
