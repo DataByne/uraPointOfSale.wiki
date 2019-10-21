@@ -7,5 +7,6 @@ This is a group project for the Kent State University CS 33901 Software Engineer
 * [[How to Create a User Story|How-to-Create-a-User-Story]]
 * [[How to turn User Stories into Feature Lists|Turning-User-Stories-into-Features]]
 * [[Development Resources and Help|Development-Resources-and-Help]]
+* [[Angular environment setup|Angular-environment-setup]]
 * [[Database Schema|Database-Schema]]
 
