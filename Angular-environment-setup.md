@@ -9,6 +9,7 @@ How to setup Angular environment for developing.
 ## Setup Angular development environment
 
 ### Linux
+
 This installs the NodeJS package manager, updates the package information, reinstalls the latest package manager, then installs Angular CLI.
 
 From a terminal:
@@ -19,10 +20,12 @@ sudo npm update
 sudo npm install -g npm@latest
 sudo npm install -g @angular/cli
 ```
-### Windows
-[Download node.js and npm](https://nodejs.org/en/) if you haven't. You can check by typing `npm --version` in a CMD or Powershell terminal (try the Windows Terminal from the Windows store or ConEmu).
 
-From a Powershell terminal:
+### Windows
+
+If you have not, download the [node.js and npm installer](https://nodejs.org/en/), choose the LTS version. You can check by typing `npm --version` in a Command Prompt or PowerShell terminal.
+
+From a Command Prompt or PowerShell terminal:
 ```PowerShell
 npm update
 npm install -g npm@latest
@@ -31,7 +34,7 @@ npm install -g @angular/cli
 
 ## Locally build and test the site
 
-This builds and locally tests the site, the `--open` or `-o` argument automatically opens a new browser to the site. Use CTRL+C in the terminal to kill a process when you no longer want the process running.
+This builds and locally tests the site, the `--open` or `-o` argument automatically opens a new browser to the site. Use CTRL+C in the terminal to kill a process when you no longer want the process running (or close the terminal window).
 
 From a terminal, in the repository working copy:
 
