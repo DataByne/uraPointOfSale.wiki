@@ -39,7 +39,7 @@ This builds and locally tests the site, the `--open` or `-o` argument automatica
 From a terminal, in the repository working copy:
 
 ```bash
-npm install --save-dev
+npm install --no-save
 ng serve --open
 ```
 
