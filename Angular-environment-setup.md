@@ -1,6 +1,8 @@
-Please use a Linux environment (Ubuntu 18.04+ releases appear to work well).
+How to setup Angular environment for developing.
 
 * [Setup Angular development environment](#setup-angular-development-environment)
+  - [Linux](#linux)
+  - [Windows](#windows)
 * [Locally build and test the site](#locally-build-and-test-the-site)
 * [Build deployment](#build-deployment)
 
