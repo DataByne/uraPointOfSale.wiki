@@ -3,7 +3,7 @@ To create our database schema we are using [dbdiagram.io](https://dbdiagram.io/h
 
 # Image
 
-![This is the database schema](https://raw.githubusercontent.com/DataByne/uraPointOfSale/master/images/database.png)
+![Database schema](https://user-images.githubusercontent.com/4835175/67623664-f6badb80-f7f5-11e9-8dfa-319da0bb82eb.png)
 
 # Code
 
