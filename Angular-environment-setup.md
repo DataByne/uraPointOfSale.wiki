@@ -19,6 +19,7 @@ sudo apt install npm
 sudo npm update
 sudo npm install -g npm@latest
 sudo npm install -g @angular/cli
+sudo install -g concurrently
 ```
 
 ### Windows
@@ -30,6 +31,7 @@ From a Command Prompt or PowerShell terminal:
 npm update
 npm install -g npm@latest
 npm install -g @angular/cli
+npm install -g concurrently
 ```
 
 ## Locally build and test the site
@@ -40,7 +42,7 @@ From a terminal, in the repository working copy:
 
 ```bash
 npm install --no-save
-ng serve --open
+npm start
 ```
 
 ## Build deployment
