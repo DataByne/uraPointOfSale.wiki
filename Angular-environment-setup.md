@@ -19,7 +19,7 @@ sudo apt install npm
 sudo npm update
 sudo npm install -g npm@latest
 sudo npm install -g @angular/cli
-sudo install -g concurrently
+sudo npm install -g concurrently
 ```
 
 ### Windows
