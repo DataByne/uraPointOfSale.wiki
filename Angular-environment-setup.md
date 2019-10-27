@@ -36,7 +36,7 @@ npm install -g concurrently
 
 ## Locally build and test the site
 
-This builds and locally tests the site, the `--open` or `-o` argument automatically opens a new browser to the site. Use CTRL+C in the terminal to kill a process when you no longer want the process running (or close the terminal window).
+This builds and locally tests the site, automatically opening a new browser to the site. Use CTRL+C in the terminal to kill a process when you no longer want the process running (or close the terminal window).
 
 From a terminal, in the repository working copy:
 
