@@ -7,47 +7,45 @@ To create our database schema we are using [dbdiagram.io](https://dbdiagram.io/h
 
 # Code
 
- ```
-table sales{
- sale_id bigint PK
- sale_date datetime
- total float
- employee int
- customer int
- items int
- }
+```
+table sales {
+  sale_id bigint PK
+  sale_date datetime
+  total float
+  employee int
+  customer int
+  items int
+}
  
-table employees{
- employee_id bigint PK
- name varchar
- age tinyint
- gender varchar
- hiring_date datetime
- phone_number varchar
- address varchar
- ssn char(9)
- email varchar
+table employees {
+  employee_id bigint PK
+  name varchar
+  age tinyint
+  gender varchar
+  hiring_date datetime
+  phone_number varchar
+  address varchar
+  ssn char(9)
+  email varchar
 }
 
-table clocks{
+table clocks {
   employee_id bigint PK
   time_in datetime PK
   time_out datetime 
-  
 }
 
-table customer{
- customer_id bigint PK
- email varchar
- name varchar
- age tinyint
- gender varchar
- address varchar
- phone_number varchar
- 
+table customer {
+  customer_id bigint PK
+  email varchar
+  name varchar
+  age tinyint
+  gender varchar
+  address varchar
+  phone_number varchar
 }
 
-table products{
+table products {
   product_id bigint PK
   product varchar
   price float
@@ -57,13 +55,13 @@ table products{
   next_refill datetime
 }
 
-table subproducts{
+table subproducts {
   product_id bigint PK
   subproduct_id bigint PK
   price float
 }
 
-table combodeals{
+table combodeals {
   deal_id bigint PK
   name varchar
   start datetime
@@ -72,22 +70,22 @@ table combodeals{
   deduction float
 }
 
-table combos{
+table combos {
   deal_id bigint PK
   product_id bigint PK
 }
 
-table categories{
+table categories {
   category_id bigint PK
   category_name varchar
 }
 
-table categoryitems{
+table categoryitems {
   category_id bigint PK
   product_id bigint PK
 }
 
-table payment{
+table payment {
   payment_id bigint PK
   sale_id bigint
   debit_amount float
