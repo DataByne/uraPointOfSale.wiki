@@ -2,6 +2,7 @@ Resources for web development and help
 
 * [General Development](#general-development)
   - [Basic Resources](#basic-resources)
+  - [Git documentation](#git-documentation)
   - [GitHub](#github)
   - [Python](#python)
 * [Front End Development](#front-end-development)
@@ -33,6 +34,10 @@ Resources for general web development
 * [MDN Web documentation](https://developer.mozilla.org/en-US/docs/Web/Reference)
 * [World Wide Web Consortium (W3C)](https://www.w3.org)
 * [W3Schools](https://www.w3schools.com)
+
+### Git Documentation
+
+* [Git Documentation](https://git-scm.com/doc)
 
 ### GitHub
 
