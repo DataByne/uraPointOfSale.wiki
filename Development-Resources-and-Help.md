@@ -14,8 +14,15 @@ Resources for web development and help
   - [Flask](#flask)
   - [PostgreSQL](#postgresql)
   - [psycopg2](#psycopg2)
+  - [sequelize](#sequelize)
 * [Development Testing](#development-testing)
   - [Behave](#behave)
+  - [Cucumber](#cucumber)
+  - [Protractor](#protractor)
+* [Code Documentation](#code-documentation)
+  - [JavaScript](#javascript)
+  - [TypeScript](#typescript)
+  - [CSS](#css)
 
 ## General Development
 
@@ -91,6 +98,10 @@ Resources for back end web development
 * [psycopg2 Python library documentation](http://initd.org/psycopg/docs/)
 * [psycopg2 tutorial for PostgreSQL](https://wiki.postgresql.org/wiki/Psycopg2_Tutorial)
 
+### Sequelize
+
+* [Sequelize documentation](https://sequelize.org/v5/)
+
 ## Development Testing
 
 Resources for development testing
@@ -98,3 +109,25 @@ Resources for development testing
 ### Behave
 
 * [Behave documentation](https://behave.readthedocs.io/en/latest)
+
+### Cucumber
+
+* [Cucumber documentation](https://cucumber.io/docs)
+
+### Protractor
+
+* [Protractor documentation](http://www.protractortest.org/#/)
+
+## Code Documentation
+
+### JavaScript
+
+* [JSDoc documentation](https://jsdoc.app/index.html)
+
+### TypeScript
+
+* [TSDoc documentation](https://github.com/microsoft/tsdoc)
+
+### CSS
+
+* [KSS documentation](https://github.com/kss-node/kss/blob/spec/SPEC.md)
