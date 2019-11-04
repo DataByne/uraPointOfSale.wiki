@@ -18,6 +18,7 @@ Resources for web development and help
   - [sequelize](#sequelize)
 * [Development Testing](#development-testing)
   - [Behave](#behave)
+  - [Chai](#chai)
   - [Cucumber](#cucumber)
   - [Protractor](#protractor)
 * [Code Documentation](#code-documentation)
@@ -114,6 +115,10 @@ Resources for development testing
 ### Behave
 
 * [Behave documentation](https://behave.readthedocs.io/en/latest)
+
+### Chai
+
+* [Chai assertions documentation](https://www.chaijs.com/api/)
 
 ### Cucumber
 
