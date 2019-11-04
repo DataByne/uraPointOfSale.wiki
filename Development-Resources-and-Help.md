@@ -5,6 +5,7 @@ Resources for web development and help
   - [Git documentation](#git-documentation)
   - [GitHub](#github)
   - [Python](#python)
+  - [Regular Expressions](#regular-expressions)
 * [Front End Development](#front-end-development)
   - [Hypertext Markup Language (HTML)](#hypertext-markup-language-html)
   - [Cascading Style Sheets (CSS)](#cascading-style-sheets-css)
@@ -54,6 +55,10 @@ Resources for general web development
 
 * [Python 3 documentation](https://docs.python.org/3/)
 * [Python at W3Schools](https://www.w3schools.com/python/default.asp)
+
+### Regular Expressions
+
+* [Regular Expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
 
 ## Front End Development
 
