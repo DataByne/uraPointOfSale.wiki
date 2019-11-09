@@ -9,7 +9,7 @@ These are the issue burndown charts for the project and each sprint generated fr
 * [0.0 - Sprint 4 Burndown](#00---sprint-4-burndown)
 * [0.0 - Sprint 5 Burndown](#00---sprint-5-burndown)
 * [0.0 - Sprint 6 Burndown](#00---sprint-6-burndown)
-* [0.1 - Sprint 6 Burndown](#01---sprint-7-burndown)
+* [0.1 - Sprint 7 Burndown](#01---sprint-7-burndown)
 
 #### [Project Burndown](https://docs.google.com/spreadsheets/d/1Ptf_Cfu6uhS4cQpsO2Y_rqoTVMmaItWAmJitJ7VaK9Q#gid=0)
 
