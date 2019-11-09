@@ -10,21 +10,12 @@ Resources for web development and help
   - [Hypertext Markup Language (HTML)](#hypertext-markup-language-html)
   - [Cascading Style Sheets (CSS)](#cascading-style-sheets-css)
   - [JavaScript (JS)](#javascript-js)
-  - [TypeScript (TS)](#typescript-ts)
-  - [Angular](#angular)
 * [Back End Development](#back-end-development)
   - [Flask](#flask)
-  - [PostgreSQL](#postgresql)
-  - [psycopg2](#psycopg2)
-  - [sequelize](#sequelize)
 * [Development Testing](#development-testing)
   - [Behave](#behave)
-  - [Chai](#chai)
-  - [Cucumber](#cucumber)
-  - [Protractor](#protractor)
 * [Code Documentation](#code-documentation)
   - [JavaScript](#javascript)
-  - [TypeScript](#typescript)
   - [CSS](#css)
 
 ## General Development
@@ -82,15 +73,6 @@ Resources for front end web development
 * [JS at W3C](https://www.w3.org/standards/webdesign/script)
 * [JS at W3Schools](https://www.w3schools.com/js/default.asp)
 
-### TypeScript (TS)
-
-* [TypeScript documentation](https://www.typescriptlang.org/docs/home.html)
-
-### Angular
-
-* [Angular documentation](https://angular.io/docs)
-* [[Angular environment setup|Angular-environment-setup]]
-
 ## Back End Development
 
 Resources for back end web development
@@ -98,20 +80,6 @@ Resources for back end web development
 ### Flask
 
 * [Flask documentation](http://flask.palletsprojects.com/en/1.1.x)
-
-### PostgreSQL
-
-* [PostgreSQL full documentation](https://www.postgresql.org/docs/12/index.html)
-* [PostgreSQL language documentation](https://www.postgresql.org/docs/12/sql.html)
-
-### psycopg2
-
-* [psycopg2 Python library documentation](http://initd.org/psycopg/docs/)
-* [psycopg2 tutorial for PostgreSQL](https://wiki.postgresql.org/wiki/Psycopg2_Tutorial)
-
-### Sequelize
-
-* [Sequelize documentation](https://sequelize.org/v5/)
 
 ## Development Testing
 
@@ -121,27 +89,11 @@ Resources for development testing
 
 * [Behave documentation](https://behave.readthedocs.io/en/latest)
 
-### Chai
-
-* [Chai assertions documentation](https://www.chaijs.com/api/)
-
-### Cucumber
-
-* [Cucumber documentation](https://cucumber.io/docs)
-
-### Protractor
-
-* [Protractor documentation](http://www.protractortest.org/#/)
-
 ## Code Documentation
 
 ### JavaScript
 
 * [JSDoc documentation](https://jsdoc.app/index.html)
-
-### TypeScript
-
-* [TSDoc documentation](https://github.com/microsoft/tsdoc)
 
 ### CSS
 
