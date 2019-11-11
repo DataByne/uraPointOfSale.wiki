@@ -1,4 +1,4 @@
-As per the specifications of or professor, [Dr. Delozier](http://www.drdelozier.net/), we are using Scrum and agile methodologies to develop our project and thus our project is broken into sprints. Our first sprint began on September 30th and the project is ongoing. 
+As per the specifications of our professor, [Dr. Delozier](http://www.drdelozier.net/), we are using Scrum and agile methodologies to develop our project and thus our project is broken into sprints. Our first sprint began on September 30th and the project is ongoing. 
 
 ## Table of Sprints
 |Sprint Number|Starting Date|Ending Date|Sprint Review and Description|
