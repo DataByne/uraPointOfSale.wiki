@@ -11,4 +11,4 @@ As per the specifications of our professor, [Dr. Delozier](http://www.drdelozier
 |[0.0 - Sprint 6](https://github.com/DataByne/uraPointOfSale/projects/10)|2019/11/04|2019/11/10|Restarted to do note taking app as assigned, user stories, features, landing page, navigation bar, created user registration and login, write a note, list notes, see note details|
 |[0.1 - Sprint 7](https://github.com/DataByne/uraPointOfSale/projects/11)|2019/11/11|2019/11/13|Edit notes, view note creation date and time, view note last edited date and time, update user information|
 |[0.2 - Sprint 7](https://github.com/DataByne/uraPointOfSale/projects/12)|2019/11/14|2019/11/17|About page, search notes, notes pagination, fix headers and responsiveness, password requirements, 404 page|
-|[0.2 - Sprint 8](https://github.com/DataByne/uraPointOfSale/projects/13)|2019/11/18|2019/11/24|Edit notes, view note creation date and time, view note last edited date and time, update user information|
+|[0.2 - Sprint 8](https://github.com/DataByne/uraPointOfSale/projects/13)|2019/11/18|2019/11/24|N/A|
